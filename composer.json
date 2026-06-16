@@ -1,0 +1,20 @@
+{
+  "name": "toweringmedia/module-store-locator",
+  "description": "Unified store location manager with Google Maps integration Combined pickup/delivery hours, blackout calendar, and capacity rules REST APIs powering pickup, delivery, and fulfillment workflows Admin geocode tools, inline hours editor, and ACL-secured menus",
+  "type": "magento2-module",
+  "homepage": "https://toweringmedia.com/toweringmedia-store-locator-suite-magento-2",
+  "license": "proprietary",
+  "require": {
+    "php": ">=8.1",
+    "magento/framework": ">=103.0"
+  },
+  "support": {
+    "docs": "https://toweringmedia.com/toweringmedia-store-locator-suite-magento-2",
+    "source": "https://github.com/Toweringmedia-extensions/module-store-locator"
+  },
+  "autoload": {
+    "files": [
+      "registration.php"
+    ]
+  }
+}
